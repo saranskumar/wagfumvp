@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* WAGFU Pet Care App Design System
+All colors MUST be HSL. Beautiful, modern pet care aesthetic.
+*/
+
+@layer base {
+  :root {
+    /* WAGFU Brand Colors - Primary Brand Blue: #0038A8 */
+    --background: 0 0% 100%; /* #FFFFFF */
+    --foreground: 0 0% 20%; /* #333333 - Primary Text */
+
+    --card: 0 0% 100%; /* #FFFFFF */
+    --card-foreground: 0 0% 20%; /* #333333 */
+
+    --popover: 0 0% 100%; /* #FFFFFF */
+    --popover-foreground: 0 0% 20%; /* #333333 */
+
+    /* WAGFU Primary - Brand Blue #0038A8 */
+    --primary: 220 100% 33%; /* #0038A8 */
+    --primary-foreground: 0 0% 100%; /* #FFFFFF - Inverse Text */
+    --primary-glow: 220 100% 43%; /* Lighter variant */
+
+    /* Secondary - Action Orange #F96100 */
+    --secondary: 23 100% 49%; /* #F96100 */
+    --secondary-foreground: 0 0% 100%; /* #FFFFFF */
+
+    /* Muted Tones - Subtle Background #F8F8F8 */
+    --muted: 0 0% 97%; /* #F8F8F8 */
+    --muted-foreground: 0 0% 40%; /* #666666 - Secondary Text */
+
+    /* Accent - Action Orange variant */
+    --accent: 0 0% 97%; /* #F8F8F8 - Subtle Background */
+    --accent-foreground: 0 0% 20%; /* #333333 */
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 97%; /* #F8F8F8 */
+    --input: 0 0% 97%; /* #F8F8F8 */
+    --ring: 220 100% 33%; /* Brand Blue */
+
+    /* WAGFU Specific Design Tokens */
+    --wagfu-blue: 220 100% 33%; /* #0038A8 - Primary Brand Blue */
+    --wagfu-orange: 23 100% 49%; /* #F96100 - Action Orange */
+    --wagfu-gray-light: 0 0% 60%; /* #999999 - Icon/Inactive Elements */
+    --wagfu-gray-medium: 0 0% 40%; /* #666666 - Secondary Text */
+    --wagfu-gray-dark: 0 0% 20%; /* #333333 - Primary Text */
+    --wagfu-background-subtle: 0 0% 97%; /* #F8F8F8 */
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--wagfu-blue)), hsl(var(--primary-glow)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--wagfu-blue)), hsl(var(--wagfu-orange)));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(var(--wagfu-background-subtle)));
+
+    /* Shadows */
+    --shadow-card: 0 4px 12px -2px hsl(var(--wagfu-blue) / 0.1);
+    --shadow-primary: 0 8px 24px -4px hsl(var(--wagfu-blue) / 0.2);
+    --shadow-soft: 0 2px 8px -2px hsl(var(--wagfu-gray-medium) / 0.1);
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 0 0% 5%; /* Dark background */
+    --foreground: 0 0% 100%; /* White text in dark mode */
+
+    --card: 0 0% 7%; /* Dark card background */
+    --card-foreground: 0 0% 100%; /* White text on cards */
+
+    --popover: 0 0% 7%; /* Dark popover */
+    --popover-foreground: 0 0% 100%; /* White text */
+
+    --primary: 220 100% 43%; /* Slightly lighter brand blue for dark mode */
+    --primary-foreground: 0 0% 100%; /* White text */
+    --primary-glow: 220 100% 53%; /* Even lighter variant */
+
+    --secondary: 23 100% 49%; /* Action orange stays same */
+    --secondary-foreground: 0 0% 100%; /* White text */
+
+    --muted: 0 0% 15%; /* Dark muted background */
+    --muted-foreground: 0 0% 60%; /* Light gray text */
+
+    --accent: 0 0% 15%; /* Dark accent background */
+    --accent-foreground: 0 0% 100%; /* White text */
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 15%; /* Dark borders */
+    --input: 0 0% 15%; /* Dark input backgrounds */
+    --ring: 220 100% 43%; /* Brand blue ring */
+
+    /* Dark mode gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--wagfu-blue)), hsl(var(--primary-glow)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--wagfu-blue)), hsl(var(--wagfu-orange)));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 7%), hsl(0 0% 12%));
+
+    /* Dark mode shadows */
+    --shadow-card: 0 4px 12px -2px hsl(0 0% 0% / 0.3);
+    --shadow-primary: 0 8px 24px -4px hsl(var(--wagfu-blue) / 0.3);
+    --shadow-soft: 0 2px 8px -2px hsl(0 0% 0% / 0.2);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
